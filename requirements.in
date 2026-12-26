@@ -1,0 +1,10 @@
+# Common runtime dependencies. Torch is resolved for its transitive dependencies,
+# then installed separately by setup.ps1 for the selected engine.
+transformers==4.57.6
+sentencepiece==0.2.3
+sacremoses==0.2.0
+numpy==2.3.5
+zstandard==0.25.0
+# Keep the transitive version used by the tested environment.
+regex==2026.12.19
+torch==2.9.1

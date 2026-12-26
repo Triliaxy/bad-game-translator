@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guide d’utilisation
+    url: https://github.com/Triliaxy/bad-game-translator/blob/main/docs/user-guide.fr.md
+    about: Modes, formats pris en charge, limites et options d’installation.
+  - name: User guide
+    url: https://github.com/Triliaxy/bad-game-translator/blob/main/docs/user-guide.md
+    about: Modes, supported formats, limits and setup options.

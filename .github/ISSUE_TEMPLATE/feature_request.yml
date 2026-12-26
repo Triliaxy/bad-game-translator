@@ -1,0 +1,40 @@
+name: Feature · Suggestion
+description: Proposer une amélioration ou un nouveau format. / Suggest an improvement or a new format.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Répondez en français ou en anglais. BGT ne déchiffre pas les jeux et n’ouvre pas leurs images (XCI, NSP…). N’ajoutez aucun texte ou fichier de jeu.
+
+        Answer in English or French. BGT does not decrypt games or open game images (XCI, NSP…). Do not include game text or files.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Rédaction / Written by
+      options:
+        - Moi / Me
+        - Un agent IA pour mon compte / An AI agent on my behalf
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin / Need
+      description: Que cherchez-vous à faire, et qu’est-ce qui vous bloque ? / What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition / Proposal
+      description: Pour un format, donnez son nom, sa documentation publique et un exemple inventé. / For a format, give its name, public documentation and an invented example.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Vérifications / Checks
+      options:
+        - label: J’ai cherché une issue similaire. / I looked for a similar issue.
+          required: true
+        - label: Ce message ne contient aucun texte de jeu ni donnée privée. / This message contains no game text or private data.
+          required: true

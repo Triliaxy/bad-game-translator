@@ -1,0 +1,80 @@
+name: Bug · Problème
+description: Signaler un problème d’installation, de traduction ou d’export. / Report a setup, translation or export problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Répondez en français ou en anglais. N’ajoutez aucun texte de jeu, fichier privé, chemin personnel ou contenu du dossier `local/`. Remplacez-les par un exemple inventé.
+
+        Answer in English or French. Do not include game text, private files, personal paths or anything from the `local/` folder. Use an invented example instead.
+  - type: dropdown
+    id: author
+    attributes:
+      label: Rédaction / Written by
+      options:
+        - Moi / Me
+        - Un agent IA pour mon compte / An AI agent on my behalf
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problème / Problem
+      description: Que se passe-t-il, et qu’attendiez-vous ? Copiez le message d’erreur sans chemin personnel. / What happens, and what did you expect? Copy the error message without personal paths.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Moteur / Engine
+      options:
+        - NVIDIA (CUDA)
+        - AMD (ROCm)
+        - CPU
+        - Je ne sais pas / Not sure
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Système et matériel / System and hardware
+      description: Version de Windows, carte graphique, RAM et VRAM. / Windows version, graphics card, RAM and VRAM.
+      placeholder: Windows 11, RTX 4070 12 GB, 32 GB RAM
+  - type: input
+    id: version
+    attributes:
+      label: Version de BGT / BGT version
+      description: Commit, ou date de téléchargement du ZIP. / Commit, or the date you downloaded the ZIP.
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Code des réglages / Settings code
+      description: Bouton « Copier le code des réglages » du récapitulatif. Il ne contient ni texte ni chemin. / “Copy settings code” button on the review page. It contains no text or paths.
+      placeholder: BGT1-fr-fr-5-chaos-8-104729
+  - type: input
+    id: format
+    attributes:
+      label: Format des fichiers / File format
+      placeholder: JSON, MSBT, SZS, RomFS…
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Vérifications / Checks
+      options:
+        - label: J’ai cherché une issue similaire. / I looked for a similar issue.
+          required: true
+        - label: Ce message ne contient aucun texte de jeu ni donnée privée. / This message contains no game text or private data.
+          required: true

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#19213b"/>
+  <path d="M10 15h44v30H32l-10 8v-8H10z" fill="#7df2ce"/>
+  <text x="32" y="36" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#19213b">BGT</text>
+</svg>
